@@ -210,9 +210,9 @@ function save(){try{localStorage.setItem('us_v2',JSON.stringify(S));}catch(e){}}
 function show(n){S.step=n;save();if(n===2&&typeof T2!=='undefined')T2=Date.now();if($('tl'))$('tl').textContent=n===3?'links saved here for':'finish the steps in';[1,2,3].forEach(i=>{$('s'+i).classList.toggle('on',i===n);$('b'+i).classList.toggle('on',i<n||(n===3));});$('sn').textContent='step '+n+' of 3';$('sd').textContent=(n===3?3:n-1)+' of 3 done';if(n===3){renderOffers();burst();}}
 // step 1
 // Leave POST_IDS empty to accept any post from our accounts; add ids to accept only those posts
-const POST_IDS=['2135728860503445939','2135728853511233785'];
+const POST_IDS=['2135728860503445939','2135730365054808234'];
 // Post links per account; until set, buttons open the profile
-const POSTS={'0xRicker':'https://x.com/0xRicker/status/2135728860503445939','0xMortyx':'https://x.com/0xMortyx/status/2135728853511233785'};
+const POSTS={'0xRicker':'https://x.com/0xRicker/status/2135728860503445939','0xMortyx':'https://x.com/0xMortyx/status/2135730365054808234'};
 document.querySelectorAll('[data-post]').forEach(a=>{const h=a.dataset.post;a.href=POSTS[h]||('https://x.com/'+h);});
 const re=/^(?:https?:\/\/)?(?:www\.|mobile\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d{5,})/i;
 function chk(){const v=$('url').value.trim();const m=v.match(re);let msg='';let ok=false;

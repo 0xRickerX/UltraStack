@@ -264,8 +264,8 @@ function updLock(){const m=matched();const sum=m.reduce((a,o)=>a+o.amt,0);countT
 renderPick();updLock();
 $('c0').onclick=()=>show(1);
 // step 1: post link
-const POST_IDS=['2136094632018931800'];
-const POSTS={'0xRicker':'https://x.com/0xRicker/status/2136094632018931800'};
+const POST_IDS=['2136095690728042572'];
+const POSTS={'0xRicker':'https://x.com/0xRicker/status/2136095690728042572'};
 document.querySelectorAll('[data-post]').forEach(a=>{const h=a.dataset.post;a.href=POSTS[h]||('https://x.com/'+h);});
 const re=/^(?:https?:\/\/)?(?:www\.|mobile\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d{5,})/i;
 function chk(){const v=$('url').value.trim();const m=v.match(re);let msg='';let ok=false;
